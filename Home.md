@@ -2,7 +2,7 @@
 
 ## Quest v1 APIs
 * v1/auth/
-    * [Authorize and get an access token](v1/Authorization)
+    * [Authorize and get an access token](Authorization)
 * v1/apps/:app_uuid/beacons
     * [List application beacons](v1/List application beacons)
 * v1/apps/:app_uuid/stores
