@@ -38,8 +38,13 @@ HTTP Status 200 if success
   "app_id": "1",
   "app_uuid": "013583d2-f164-4eb3-9dfc-524076d4b204",
   "user_uuid": "test-user-uuid",
-  "token": "pjB2a3Sl8WLK1MEq166cAlQzrw4WXUg4A9tNnJfzJGc=",
-  "expiration_date": "2015-12-01T02:45:20.426Z",
+  "token": "b3cIvDSdQ7iphDPN430ewlny490tR8QDNoHR4G7gaRM=",
+  "expiration_date": "2015-12-01T06:01:50.869Z",
+  "urls": {
+    "beacon_flyer_img": "http://cms.quest-platform.com/upload/online/beaconContent/:beacon_id/:beacon_flyers_distance/:beacon_flyers_order/:beacon_flyers_content",
+    "beacon_flyer_audio": "http://cms.quest-platform.com/upload/online/beaconContent/:beacon_id/:beacon_flyers_distance/:beacon_flyers_order/:beacon_flyers_audio_file",
+    "beacon_flyer_video_thumbnail": "http://cms.quest-platform.com/upload/online/beaconContent/:beacon_id/:beacon_flyers_distance/:beacon_flyers_order/video/:beacon_flyers_videoimg_file"
+  },
   "latest_sdk": {
     "version": "0.1.0",
     "homepage": "https://github.com/shine-chen/QuestSDK-iOS"
