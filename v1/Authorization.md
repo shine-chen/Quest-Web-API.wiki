@@ -38,8 +38,12 @@ HTTP Status 200 if success
   "app_id": "1",
   "app_uuid": "013583d2-f164-4eb3-9dfc-524076d4b204",
   "user_uuid": "test-user-uuid",
-  "token": "CxeLKDp4dd4MlA8lD1fHxb0Kvvj8sP7J0iBE75xvfZ0=",
-  "expiration_date": "2015-11-10T07:08:11.262Z"
+  "token": "pjB2a3Sl8WLK1MEq166cAlQzrw4WXUg4A9tNnJfzJGc=",
+  "expiration_date": "2015-12-01T02:45:20.426Z",
+  "latest_sdk": {
+    "version": "0.1.0",
+    "homepage": "https://github.com/shine-chen/QuestSDK-iOS"
+  }
 }
 ```
 
