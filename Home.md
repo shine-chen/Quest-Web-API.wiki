@@ -1,6 +1,8 @@
 # Welcome
 
 ## Quest v1 APIs
+* v1/platform/
+    * [Get platform SDK info](Platform)
 * v1/auth/
     * [Authorize and get an access token](Authorization)
 * v1/apps/:app_uuid/beacons
